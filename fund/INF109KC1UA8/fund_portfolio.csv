@@ -1,0 +1,33 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 73.8% of portfolio value | Unresolved: 26.2% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 26.2% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:55:17.671876+00:00
+holding,kind,weight_pct
+Government Securities,Bonds and other debt,48.327137
+Not matched to a company,Bonds and other debt,26.161912
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.974188
+Life Insurance Corporation of India,Shares,2.053899
+Net Receivables / Payables,Cash and equivalents,2.015620
+Kotak Mahindra Bank Ltd.,Shares,1.726186
+Samvardhana Motherson International Limited,Shares,1.704919
+Mahindra & Mahindra Ltd.,Shares,1.563499
+Titan Company Limited,Shares,1.179323
+HDFC Bank Ltd.,Shares,1.081072
+V-Mart Retail Limited,Shares,1.042687
+AXIS Bank Ltd.,Shares,0.998985
+InterGlobe Aviation Limited,Shares,0.995795
+Swiggy Limited,Shares,0.985906
+Tata Consumer Products Limited,Shares,0.929763
+Tata Steel Limited,Shares,0.906370
+Nippon Life India Asset Management Limited,Shares,0.790043
+Motherson Sumi Wiring India Limited,Shares,0.733900
+Pfizer Ltd.,Shares,0.645007
+Jindal Stainless Limited,Shares,0.608429
+Biocon Ltd.,Shares,0.575360

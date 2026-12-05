@@ -1,0 +1,24 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 96.4% of portfolio value | Unresolved: 3.6% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 3.6% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:54:06.096672+00:00
+holding,kind,weight_pct
+Infosys Ltd,Shares,31.665339
+Tata Consultancy Services Ltd.,Shares,19.759921
+HCL Technologies Ltd,Shares,11.636799
+Tech Mahindra Limited,Shares,10.445505
+Coforge Limited,Shares,6.539797
+Persistent Systems Limited,Shares,6.041386
+Wipro Ltd.,Shares,4.931756
+Not matched to a company,Shares,3.609952
+Mphasis Limited,Shares,3.071377
+Oracle Financial Services Software Limited,Shares,2.191622
+TREPS / Repo / Reverse Repo,Cash and equivalents,0.195056
+Net Receivables / Payables,Cash and equivalents,-0.088510

@@ -1,0 +1,66 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 82.5% of portfolio value | Unresolved: 17.5% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 17.5% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:54:22.109655+00:00
+holding,kind,weight_pct
+Margin / Deposits,Cash and equivalents,47.126530
+Not matched to a company,Bonds and other debt,17.457038
+Net Receivables / Payables,Cash and equivalents,7.801362
+AXIS Bank Ltd.,Shares,6.525682
+Government Securities,Bonds and other debt,6.326243
+Bharti Airtel Ltd.,Shares,5.145271
+Cash & Bank Balance,Cash and equivalents,4.884961
+Kotak Mahindra Bank Ltd.,Shares,4.618593
+Hindustan Aeronautics Limited,Shares,4.105887
+Mahindra & Mahindra Ltd.,Shares,3.560126
+Titan Company Limited,Shares,3.319154
+Reliance Industries Ltd,Shares,2.850309
+NTPC Limited,Shares,2.640737
+Vodafone Idea Limited,Shares,2.076602
+RBL Bank Limited,Shares,1.784074
+ICICI Bank Ltd.,Shares,1.637847
+UltraTech Cement Ltd,Shares,1.607448
+HDFC Life Insurance Company Limited,Shares,1.523073
+Larsen & Toubro Limited,Shares,1.507283
+Jio Financial Services Limited,Shares,1.486253
+Tata Power Co. Ltd,Shares,1.419888
+Cipla Ltd.,Shares,1.247973
+Infosys Ltd,Shares,1.220249
+Meesho Limited,Shares,1.176533
+Bank Of Baroda,Shares,1.142660
+Indus Towers Limited,Shares,1.029560
+HDFC Bank Ltd.,Shares,1.000707
+State Bank Of India,Shares,0.790917
+HCL Technologies Ltd,Shares,0.727445
+Bajaj Finserv Limited,Shares,0.700793
+Britannia Industries Ltd.,Shares,0.675288
+Pine Labs Limited,Shares,0.557586
+AU Small Finance Bank Limited,Shares,0.550127
+ITC Ltd,Shares,0.541759
+Maruti Suzuki India Ltd.,Shares,0.518346
+Bajaj Finance Limited,Shares,0.512524
+Bharat Electronics Ltd.,Shares,0.511414
+Hindustan Petroleum Corporation Ltd,Shares,0.501827
+Godrej Properties Limited,Shares,0.491349
+Cholamandalam Investment and Finance Company Ltd,Shares,0.490494
+Ambuja Cements Ltd.,Shares,0.486273
+Marico Limited,Shares,0.480270
+Sun Pharmaceutical Industries Ltd.,Shares,0.452763
+Hindustan Unilever Ltd.,Shares,0.447760
+Bandhan Bank Limited,Shares,0.394185
+SBI Life Insurance Company Limited,Shares,0.350761
+ICICI Lombard General Insurance Company Limited,Shares,0.230056
+Asian Paints Ltd.,Shares,0.211028
+Max Financial Services Limited,Shares,0.174644
+Yes Bank Ltd.,Shares,0.068566
+JSW Steel Limited,Shares,0.030599
+Sedemac Mechatronics Limited,Shares,0.007768
+Derivative Positions,Derivatives,-47.126585

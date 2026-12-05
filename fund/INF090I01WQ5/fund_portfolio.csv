@@ -1,0 +1,64 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 68.0% of portfolio value | Unresolved: 32.0% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 32.0% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:54:20.306586+00:00
+holding,kind,weight_pct
+Not matched to a company,Bonds and other debt,31.967743
+Net Receivables / Payables,Cash and equivalents,4.249715
+AXIS Bank Ltd.,Shares,3.162444
+ICICI Bank Ltd.,Shares,2.871501
+State Bank Of India,Shares,2.683205
+Bharti Airtel Ltd.,Shares,2.432395
+HDFC Bank Ltd.,Shares,2.376105
+Larsen & Toubro Limited,Shares,2.280333
+Mahindra & Mahindra Ltd.,Shares,1.975419
+Bharat Electronics Ltd.,Shares,1.950683
+Kotak Mahindra Bank Ltd.,Shares,1.940358
+Infosys Ltd,Shares,1.901915
+UltraTech Cement Ltd,Shares,1.899335
+Reliance Industries Ltd,Shares,1.729432
+Government Securities,Bonds and other debt,1.706221
+Dr. Reddy's Laboratories Ltd.,Shares,1.446632
+Cipla Ltd.,Shares,1.422722
+RBL Bank Limited,Shares,1.421793
+InterGlobe Aviation Limited,Shares,1.323392
+Tata Power Co. Ltd,Shares,1.318577
+Cholamandalam Investment and Finance Company Ltd,Shares,1.318214
+Tata Steel Limited,Shares,1.312959
+Global Health Limited,Shares,1.310670
+Margin / Deposits,Cash and equivalents,1.303039
+Marico Limited,Shares,1.283993
+Metropolis Healthcare Limited,Shares,1.251091
+TVS Motor Company Ltd.,Shares,1.250464
+Asian Paints Ltd.,Shares,1.241193
+Britannia Industries Ltd.,Shares,1.241193
+Ashok Leyland Ltd.,Shares,1.217516
+The Phoenix Mills Ltd.,Shares,1.196681
+Astral Limited,Shares,1.189684
+Tbo Tek Limited,Shares,1.053929
+Tata Consultancy Services Ltd.,Shares,1.051980
+Dixon Technologies (India) Limited,Shares,1.050887
+Kirloskar Oil Engines Limited,Shares,1.050134
+Pine Labs Limited,Shares,0.995572
+Eris Lifesciences Limited,Shares,0.958940
+Sedemac Mechatronics Limited,Shares,0.953548
+Data Patterns (India) Limited,Shares,0.943888
+Lenskart Solutions Limited,Shares,0.907088
+Multi Commodity Exchange of India Ltd,Shares,0.901741
+Exide Industries Ltd.,Shares,0.897458
+Cash & Bank Balance,Cash and equivalents,0.765199
+Amber Enterprises India Limited,Shares,0.717202
+PB Fintech Limited,Shares,0.573268
+GE Vernova T&D India Limited,Shares,0.541899
+ICICI Lombard General Insurance Company Limited,Shares,0.492560
+Emmvee Photovoltaic Power Limited,Shares,0.156353
+Aptus Value Housing Finance India Limited,Shares,0.114776
+Derivative Positions,Derivatives,-1.303039

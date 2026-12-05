@@ -1,0 +1,14 @@
+﻿# View: fund_performance
+# Question: How has it done for the risk taken?
+# As of: 2026-12-05
+# Data as of: 04 Dec 2026 (1 days old)
+# Coverage: — of portfolio value | Unresolved: — | Confidence: medium
+# Source modules: m2, m0
+# Notes:
+#   - Benchmark comparisons are left out of this public copy: the index data is licensed for personal use. The self-hosted app shows them.
+#   - Average maturity and yield to maturity are not shown: fund houses publish them in their monthly factsheets, which this site does not load yet.
+# Generated: 2026-12-05T02:56:05.674331+00:00
+measure,1y,3y,5y,meaning
+Return a year,0.059086,0.072821,0.067121,"Annualised, with dividends reinvested."
+Volatility,0.006442,0.005036,0.004742,"How widely its daily price swings, scaled to a year."
+Deepest fall,-0.002317,-0.002317,-0.003580,The largest fall from a high within the period.

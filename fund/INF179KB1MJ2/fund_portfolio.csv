@@ -1,0 +1,57 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 87.5% of portfolio value | Unresolved: 12.5% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 12.5% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:54:47.981843+00:00
+holding,kind,weight_pct
+Government Securities,Bonds and other debt,35.866481
+Margin / Deposits,Cash and equivalents,17.544726
+Not matched to a company,Bonds and other debt,12.485820
+ICICI Bank Ltd.,Shares,8.519968
+Larsen & Toubro Limited,Shares,7.809815
+TREPS / Repo / Reverse Repo,Cash and equivalents,6.338796
+Reliance Industries Ltd,Shares,5.541162
+Net Receivables / Payables,Cash and equivalents,2.781311
+HDFC Bank Ltd.,Shares,2.170585
+State Bank Of India,Shares,1.341621
+AXIS Bank Ltd.,Shares,1.131680
+Bharti Airtel Ltd.,Shares,1.129463
+Infosys Ltd,Shares,0.847633
+Firstsource Solutions Ltd.,Shares,0.838048
+Maruti Suzuki India Ltd.,Shares,0.815230
+Suprajit Engineering Ltd.,Shares,0.678035
+United Spirits Limited,Shares,0.667806
+Vedant Fashions Limited,Shares,0.650353
+Kovai Medical Center & Hospital Ltd,Shares,0.624030
+City Union Bank Ltd,Shares,0.612871
+SBI Life Insurance Company Limited,Shares,0.593200
+Balkrishna Industries Ltd.,Shares,0.592986
+Transport Corporation of India Ltd,Shares,0.590411
+West Coast Paper Mills Limited,Shares,0.583329
+Power Grid Corporation of India Limited,Shares,0.568665
+Dr. Lal Pathlabs Limited,Shares,0.545490
+Vishal Mega Mart Limited,Shares,0.543344
+Shoppers Stop Ltd,Shares,0.520239
+ITC Ltd,Shares,0.474961
+Lupin Ltd,Shares,0.431542
+Vesuvius India Ltd.,Shares,0.386621
+Zensar Technologies Ltd.,Shares,0.383044
+Alkem Laboratories Limited,Shares,0.365806
+Lumax Industries Ltd.,Shares,0.355362
+Gujarat Pipavav Port Limited,Shares,0.341414
+Usha Martin Ltd.,Shares,0.318953
+TCPL Packaging Limited,Shares,0.314805
+Voltamp Transformers Limited,Shares,0.296135
+Hindustan Petroleum Corporation Ltd,Shares,0.243632
+Huhtamaki India Limited,Shares,0.222173
+SKF India Ltd.,Shares,0.199498
+Finolex Cables Ltd.,Shares,0.185907
+Bayer CropScience Limited.,Shares,0.091773
+Derivative Positions,Derivatives,-17.544724

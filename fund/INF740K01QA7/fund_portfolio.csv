@@ -1,0 +1,35 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 84.5% of portfolio value | Unresolved: 15.5% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 15.5% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:54:05.158159+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,15.525281
+Units of Other Schemes,Other funds,14.498168
+Reliance Industries Ltd,Shares,8.865080
+Tata Steel Limited,Shares,8.117770
+Oil And Natural Gas Corporation Ltd,Shares,6.856624
+Hindustan Zinc Ltd.,Shares,5.793896
+Indian Oil Corporation Ltd.,Shares,5.592483
+Hindustan Petroleum Corporation Ltd,Shares,5.058636
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.277253
+Hindalco Industries Ltd.,Shares,4.120547
+Petronet Lng Ltd.,Shares,4.114198
+Oil India Limited,Shares,3.690661
+Coal India Limited,Shares,3.576355
+National Aluminium Co. Ltd.,Shares,3.499903
+Gail (India) Ltd.,Shares,1.297197
+NMDC Ltd,Shares,1.287840
+ACME Solar Holdings Limited,Shares,1.159961
+Gujarat Gas Limited,Shares,0.883219
+Mahanagar Gas Limited,Shares,0.803173
+Godawari Power and Ispat Ltd.,Shares,0.538372
+Jindal Saw Ltd.,Shares,0.493702
+Irm Energy Limited,Shares,0.166433
+Net Receivables / Payables,Cash and equivalents,-0.216752

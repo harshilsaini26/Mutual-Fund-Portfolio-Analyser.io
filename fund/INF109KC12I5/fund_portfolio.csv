@@ -1,0 +1,58 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 93.8% of portfolio value | Unresolved: 6.2% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 6.2% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:55:17.015294+00:00
+holding,kind,weight_pct
+State Bank Of India,Shares,17.100751
+NTPC Limited,Shares,9.493757
+Power Grid Corporation of India Limited,Shares,8.297543
+Not matched to a company,Shares,6.158043
+Coal India Limited,Shares,5.256498
+Life Insurance Corporation of India,Shares,4.961530
+Indian Oil Corporation Ltd.,Shares,4.725474
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.722370
+Bharat Electronics Ltd.,Shares,4.208633
+Oil And Natural Gas Corporation Ltd,Shares,4.116508
+NHPC Limited,Shares,2.627633
+Oil India Limited,Shares,2.435870
+Bank Of Baroda,Shares,2.345106
+Margin / Deposits,Cash and equivalents,2.138719
+General Insurance Corporation of India,Shares,2.122441
+Hindustan Aeronautics Limited,Shares,2.072150
+Canara Bank,Shares,1.983046
+Sjvn Limited,Shares,1.482989
+Gail (India) Ltd.,Shares,1.280306
+Bharat Heavy Electricals Ltd.,Shares,1.261545
+Engineers India Ltd.,Shares,1.257854
+SBI Life Insurance Company Limited,Shares,1.210133
+Central Bank of India,Shares,1.107979
+Indian Bank,Shares,1.098061
+Bank of India,Shares,1.030201
+Union Bank of India,Shares,1.020548
+National Aluminium Co. Ltd.,Shares,0.927483
+Lic Housing Finance Ltd.,Shares,0.859605
+Gujarat Gas Limited,Shares,0.835281
+MOIL Limited,Shares,0.570007
+NLC India Limited,Shares,0.569872
+Repco Home Finance Limited,Shares,0.515168
+Petronet Lng Ltd.,Shares,0.351942
+NMDC Steel Limited,Shares,0.339249
+Mangalore Refinery & Petrochemicals,Shares,0.303700
+Hindustan Petroleum Corporation Ltd,Shares,0.252041
+Astra Microwave Products Ltd.,Shares,0.239912
+Tamil Nadu Newsprint And Papers Ltd,Shares,0.239513
+Data Patterns (India) Limited,Shares,0.215347
+Canara HSBC Life Insurance Company Limited,Shares,0.173254
+Chennai Petroleum Corporation Ltd.,Shares,0.106503
+Can Fin Homes Ltd.,Shares,0.071094
+Steel Authority of India Ltd.,Shares,0.063412
+Derivative Positions,Derivatives,-0.405191
+Net Receivables / Payables,Cash and equivalents,-1.743880

@@ -1,0 +1,23 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-05
+# Data as of: 31 Oct 2026 (35 days old)
+# Coverage: 82.3% of portfolio value | Unresolved: 17.7% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 17.7% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-05T02:54:45.667608+00:00
+holding,kind,weight_pct
+Dlf Limited,Shares,21.735266
+The Phoenix Mills Ltd.,Shares,17.926472
+Not matched to a company,Shares,17.692405
+Prestige Estates Projects Limited,Shares,12.016455
+Godrej Properties Limited,Shares,10.395172
+Oberoi Realty Limited,Shares,9.499942
+Brigade Enterprises Limited,Shares,4.790775
+Anant Raj Limited,Shares,3.345159
+Sobha Limited,Shares,2.455599
+TREPS / Repo / Reverse Repo,Cash and equivalents,0.231612
+Net Receivables / Payables,Cash and equivalents,-0.088857
