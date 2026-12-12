@@ -1,0 +1,33 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 85.5% of portfolio value | Unresolved: 14.5% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 14.5% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:53:01.851192+00:00
+holding,kind,weight_pct
+Derivative Positions,Derivatives,17.437161
+Not matched to a company,Shares,14.513896
+Divi's Laboratories Ltd.,Shares,8.449813
+Samvardhana Motherson International Limited,Shares,5.915234
+Zydus Lifesciences Limited,Shares,5.863850
+Solar Industries India Limited,Shares,5.333151
+Torrent Pharmaceuticals Ltd.,Shares,5.091785
+Bosch Ltd,Shares,4.856312
+Cash & Bank Balance,Cash and equivalents,4.666330
+Bajaj Auto Limited,Shares,4.662088
+Bharat Heavy Electricals Ltd.,Shares,4.331624
+Titan Company Limited,Shares,3.913122
+TVS Motor Company Ltd.,Shares,3.814007
+State Bank Of India,Shares,2.865514
+Grasim Industries Ltd,Shares,2.635344
+JSW Steel Limited,Shares,2.603170
+Vedanta Ltd.,Shares,2.601520
+Punjab National Bank,Shares,1.572061
+ICICI Bank Ltd.,Shares,1.529633
+Siemens Energy India Limited,Shares,1.154974
+Net Receivables / Payables,Cash and equivalents,-3.810589

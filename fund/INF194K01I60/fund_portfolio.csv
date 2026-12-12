@@ -1,0 +1,19 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 25.4% of portfolio value | Unresolved: 74.6% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 74.6% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+# Generated: 2026-12-12T10:49:07.505944+00:00
+holding,kind,weight_pct
+Not matched to a company,Bonds and other debt,74.642214
+TREPS / Repo / Reverse Repo,Cash and equivalents,12.129707
+Government Securities,Bonds and other debt,8.385907
+UltraTech Cement Ltd,Bonds and other debt,2.819353
+Reliance Industries Ltd,Bonds and other debt,2.652542
+L&T Finance Limited,Bonds and other debt,1.337222
+Cash & Bank Balance,Cash and equivalents,0.016141
+Net Receivables / Payables,Cash and equivalents,-1.983086

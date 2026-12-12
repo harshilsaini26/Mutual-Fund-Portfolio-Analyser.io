@@ -1,0 +1,65 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 55.3% of portfolio value | Unresolved: 44.7% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 44.7% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:49:56.298645+00:00
+holding,kind,weight_pct
+Not matched to a company,Bonds and other debt,44.718318
+Margin / Deposits,Cash and equivalents,37.269132
+Physical Commodity,"REITs, InvITs and other",16.131741
+Government Securities,Bonds and other debt,6.214990
+Cash & Bank Balance,Cash and equivalents,5.563347
+HDFC Bank Ltd.,Shares,4.439616
+Steel Authority of India Ltd.,Shares,2.922956
+Vodafone Idea Limited,Shares,2.677226
+Units of Other Schemes,Other funds,2.672256
+Sun Pharmaceutical Industries Ltd.,Bonds and other debt,2.521777
+ICICI Bank Ltd.,Shares,1.748463
+Net Receivables / Payables,Cash and equivalents,1.670942
+NMDC Ltd,Shares,1.131787
+Reliance Industries Ltd,Shares,1.122974
+Grasim Industries Ltd,Shares,0.958033
+Infosys Ltd,Shares,0.714517
+Bharti Airtel Ltd.,Shares,0.627746
+BSE Ltd.,Shares,0.354351
+Rec Limited,Shares,0.340549
+Hindalco Industries Ltd.,Shares,0.308399
+Ashok Leyland Ltd.,Shares,0.253388
+Adani Green Energy Limited,Shares,0.235972
+Yes Bank Ltd.,Shares,0.228293
+Oil And Natural Gas Corporation Ltd,Shares,0.167223
+AXIS Bank Ltd.,Shares,0.163797
+Tata Motors Limited,Shares,0.161456
+Indus Towers Limited,Shares,0.160130
+Kalyan Jewellers India Limited,Shares,0.158350
+Bajaj Finance Limited,Shares,0.149302
+TVS Motor Company Ltd.,Shares,0.148218
+Hindustan Zinc Ltd.,Shares,0.133430
+Glenmark Pharmaceuticals ltd,Shares,0.130523
+Hindustan Aeronautics Limited,Shares,0.129837
+JSW Steel Limited,Shares,0.121687
+UPL Limited,Shares,0.098302
+Adani Enterprises Ltd.,Shares,0.096546
+Container Corporation Of India Ltd.,Shares,0.093995
+IndusInd Bank Ltd.,Shares,0.080926
+ITC Ltd,Shares,0.080162
+Coal India Limited,Shares,0.070681
+Union Bank of India,Shares,0.055388
+Jio Financial Services Limited,Shares,0.046895
+Fortis Healthcare Ltd,Shares,0.046071
+Bank Of Baroda,Shares,0.037571
+Hindustan Unilever Ltd.,Shares,0.033880
+Tata Consumer Products Limited,Shares,0.028479
+NTPC Limited,Shares,0.023944
+Max Financial Services Limited,Shares,0.008075
+Mahindra & Mahindra Ltd.,Shares,0.007645
+Aurobindo Pharma Ltd.,Shares,0.006225
+JSW Energy Limited,Shares,0.003621
+Derivative Positions,Derivatives,-37.269132

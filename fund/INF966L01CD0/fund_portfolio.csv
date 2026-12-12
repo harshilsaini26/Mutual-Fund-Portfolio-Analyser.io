@@ -1,0 +1,28 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 94.1% of portfolio value | Unresolved: 5.9% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 5.9% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:52:53.627289+00:00
+holding,kind,weight_pct
+Derivative Positions,Derivatives,32.815329
+TREPS / Repo / Reverse Repo,Cash and equivalents,21.101448
+Zydus Lifesciences Limited,Shares,10.251635
+Aurobindo Pharma Ltd.,Shares,9.830607
+GlaxoSmithkline Pharmaceuticals Ltd.,Shares,8.894599
+Strides Pharma Science Limited,Shares,8.787925
+Pfizer Ltd.,Shares,7.144306
+Not matched to a company,Shares,5.903543
+Ipca Laboratories Ltd.,Shares,5.366937
+Zydus Wellness Limited,Shares,4.502844
+LG Electronics India Limited,Shares,3.342280
+Colgate-Palmolive (India) Ltd.,Shares,3.182654
+Government Securities,Bonds and other debt,2.871276
+Dr. Reddy's Laboratories Ltd.,Shares,2.606704
+Sumitomo Chemical India Limited,Shares,0.192967
+Net Receivables / Payables,Cash and equivalents,-26.795054

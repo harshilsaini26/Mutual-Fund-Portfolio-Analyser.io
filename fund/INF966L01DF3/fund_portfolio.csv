@@ -1,0 +1,26 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 85.9% of portfolio value | Unresolved: 14.1% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 14.1% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:52:51.699178+00:00
+holding,kind,weight_pct
+TREPS / Repo / Reverse Repo,Cash and equivalents,24.685692
+Derivative Positions,Derivatives,22.526729
+Not matched to a company,Shares,14.097447
+Adani Green Energy Limited,Shares,10.075608
+Adani Enterprises Ltd.,Shares,9.775593
+Kalyani Steels Ltd,Shares,8.791799
+Lloyds Metals and Energy Limited,Shares,8.389358
+Hfcl Limited,Shares,7.773473
+Premier Energies Limited,Shares,5.041815
+Sumitomo Chemical India Limited,Shares,4.095726
+Adani Power Limited,Shares,3.338569
+Government Securities,Bonds and other debt,3.160957
+Colgate-Palmolive (India) Ltd.,Shares,0.430315
+Net Receivables / Payables,Cash and equivalents,-22.183081

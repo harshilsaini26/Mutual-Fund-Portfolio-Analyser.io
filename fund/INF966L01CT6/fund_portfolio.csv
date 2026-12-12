@@ -1,0 +1,26 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 86.2% of portfolio value | Unresolved: 13.8% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 13.8% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:52:56.542648+00:00
+holding,kind,weight_pct
+Derivative Positions,Derivatives,16.527096
+Not matched to a company,Shares,13.770030
+Tanla Platforms Limited,Shares,10.774463
+Bharti Airtel Ltd.,Shares,10.273632
+Indus Towers Limited,Shares,9.794767
+TREPS / Repo / Reverse Repo,Cash and equivalents,9.224019
+Hfcl Limited,Shares,8.996442
+Black Box Limited,Shares,8.560372
+Sonata Software Ltd.,Shares,7.592857
+Aequs Limited,Shares,6.551892
+Persistent Systems Limited,Shares,6.297964
+Digitide Solutions Limited,Shares,4.017245
+Government Securities,Bonds and other debt,3.237801
+Net Receivables / Payables,Cash and equivalents,-15.618580

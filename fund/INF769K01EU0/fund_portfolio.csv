@@ -1,0 +1,41 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 83.3% of portfolio value | Unresolved: 16.7% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 16.7% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:52:00.789389+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,16.707376
+ICICI Bank Ltd.,Shares,9.122973
+HDFC Bank Ltd.,Shares,8.532940
+Bharti Airtel Ltd.,Shares,6.429980
+Infosys Ltd,Shares,6.061270
+Reliance Industries Ltd,Shares,6.037524
+Bajaj Finance Limited,Shares,4.377500
+One 97 Communications Limited,Shares,4.348647
+Maruti Suzuki India Ltd.,Shares,3.896061
+Siemens Energy India Limited,Shares,3.224076
+TREPS / Repo / Reverse Repo,Cash and equivalents,3.171884
+Skf India (industrial) Limited,Shares,2.854656
+Sona BLW Precision Forgings Limited,Shares,2.818785
+Ratnamani Metals & Tubes Ltd,Shares,2.781725
+Sapphire Foods India Limited,Shares,2.601292
+Arvind Fashions Limited,Shares,2.500319
+Gujarat Fluorochemicals Limited,Shares,2.212171
+Syngene International Limited,Shares,2.066359
+SBI Life Insurance Company Limited,Shares,2.063496
+Orient Electric Limited,Shares,1.935177
+Sobha Limited,Shares,1.842760
+Steel Authority of India Ltd.,Shares,1.441282
+FSN E-Commerce Ventures Limited,Shares,1.072690
+Equitas Small Finance Bank Limited,Shares,0.972540
+Units of Other Schemes,Other funds,0.657732
+Net Receivables / Payables,Cash and equivalents,0.268785
+Margin / Deposits,Cash and equivalents,0.263724
+Derivative Positions,Derivatives,-0.263724

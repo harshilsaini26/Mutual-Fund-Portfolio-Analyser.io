@@ -1,0 +1,26 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 76.2% of portfolio value | Unresolved: 23.8% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 23.8% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:52:55.161604+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,23.848216
+Derivative Positions,Derivatives,21.592635
+TREPS / Repo / Reverse Repo,Cash and equivalents,15.116348
+Indus Towers Limited,Shares,10.055707
+Aurobindo Pharma Ltd.,Shares,9.915085
+Adani Green Energy Limited,Shares,9.906231
+Adani Enterprises Ltd.,Shares,8.499332
+Bharat Heavy Electricals Ltd.,Shares,4.833889
+Life Insurance Corporation of India,Shares,3.934644
+Hfcl Limited,Shares,3.707592
+Bharti Airtel Ltd.,Shares,3.590546
+Government Securities,Bonds and other debt,3.318090
+LG Electronics India Limited,Shares,2.871943
+Net Receivables / Payables,Cash and equivalents,-21.190258

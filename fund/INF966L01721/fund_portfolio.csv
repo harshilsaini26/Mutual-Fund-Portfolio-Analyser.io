@@ -1,0 +1,33 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 86.4% of portfolio value | Unresolved: 13.6% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 13.6% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:52:53.877005+00:00
+holding,kind,weight_pct
+Derivative Positions,Derivatives,16.812217
+TREPS / Repo / Reverse Repo,Cash and equivalents,14.927714
+Not matched to a company,Shares,13.595566
+Samvardhana Motherson International Limited,Shares,9.792449
+Indus Towers Limited,Shares,9.335936
+Adani Green Energy Limited,Shares,8.803058
+Kalyani Steels Ltd,Shares,6.899058
+Adani Power Limited,Shares,6.441826
+Adani Enterprises Ltd.,Shares,5.696325
+Bharat Heavy Electricals Ltd.,Shares,4.248623
+NCC Limited,Shares,3.398285
+Simplex Infrastructures Limited,Shares,3.032941
+Lloyds Metals and Energy Limited,Shares,2.936775
+Government Securities,Bonds and other debt,2.786821
+Mangalam Cement Ltd.,Shares,2.601113
+Tata Power Co. Ltd,Shares,2.504290
+Bharat Bijlee Ltd.,Shares,1.024212
+Om Infra Limited,Shares,0.821195
+Orissa Minerals Development Company Limited,Shares,0.502750
+Ravindra Energy Limited,Shares,0.151064
+Net Receivables / Payables,Cash and equivalents,-16.312218

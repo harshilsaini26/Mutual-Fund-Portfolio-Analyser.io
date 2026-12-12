@@ -1,0 +1,15 @@
+﻿# View: fund_xray_header
+# Question: How has this fund done, and against what?
+# As of: 2026-12-12
+# Data as of: 11 Dec 2026 (1 days old)
+# Coverage: — of portfolio value | Unresolved: — | Confidence: medium
+# Source modules: m2, m0
+# Notes:
+#   - The benchmark here is an index fund that tracks the index, not the index itself, whose levels are licensed for personal use. That fund's costs keep it a little behind the index, so this fund's lead over it reads a little larger than over the index.
+#   - Over 1 year the capture ratios rest on 7 rising and 6 falling months of the benchmark; that few makes them rough.
+# Generated: 2026-12-12T10:52:00.075209+00:00
+window,obs_days,return_ann,return_cum,volatility_ann,max_dd,confidence,sharpe,sortino,treynor,risk_free_pct,bench_return_ann,beta,tracking_error,alpha_ann,information_ratio,up_capture,down_capture,interpolated_pct
+1 year,365,0.053035,0.053035,0.153174,-0.150578,medium,-0.000692,-0.000970,-0.000107,5.3141,0.036661,0.995012,0.030126,0.016292,0.543517,1.123808,1.034471,0.000000
+3 years,1096,0.121414,0.410699,0.142902,-0.171148,high,0.431149,0.598465,0.063867,5.9802,0.096334,0.964692,0.027453,0.026370,0.913561,1.092453,0.981622,0.000000
+5 years,1824,0.120379,0.764775,0.140261,-0.176694,high,0.436051,0.604029,0.063975,5.9218,0.107464,0.956007,0.027381,0.015037,0.471677,1.006893,0.946503,0.000000
+Since 29 Dec 2015,4000,0.178086,5.025922,0.162033,-0.378100,high,0.750526,1.030515,,5.6476,,,,,,,,0.000000

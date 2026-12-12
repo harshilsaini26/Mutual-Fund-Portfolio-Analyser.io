@@ -1,0 +1,29 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2026-12-12
+# Data as of: 31 Oct 2026 (42 days old)
+# Coverage: 78.0% of portfolio value | Unresolved: 22.0% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 22.0% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2026-12-12T10:52:51.518084+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,21.958906
+Derivative Positions,Derivatives,11.345734
+Aurobindo Pharma Ltd.,Shares,9.701383
+Adani Green Energy Limited,Shares,9.610123
+Indus Towers Limited,Shares,9.443060
+LG Electronics India Limited,Shares,9.055060
+ITC Ltd,Shares,5.267950
+Samvardhana Motherson International Limited,Shares,4.846701
+Adani Enterprises Ltd.,Shares,4.728256
+Lloyds Metals and Energy Limited,Shares,4.700444
+Premier Energies Limited,Shares,4.442087
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.195142
+Adani Power Limited,Shares,3.309787
+Government Securities,Bonds and other debt,3.240599
+Zydus Wellness Limited,Shares,3.043830
+Brooks Laboratories Limited,Shares,1.979687
+Net Receivables / Payables,Cash and equivalents,-10.868749
