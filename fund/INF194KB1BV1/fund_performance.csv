@@ -1,0 +1,15 @@
+﻿# View: fund_performance
+# Question: How has it done against its benchmark, for the risk taken?
+# As of: 2026-12-26
+# Data as of: 24 Dec 2026 (2 days old)
+# Coverage: — of portfolio value | Unresolved: — | Confidence: medium
+# Source modules: m2, m0
+# Notes:
+#   - The benchmark here is an index fund that tracks the index, not the index itself, whose levels are licensed for personal use. That fund's costs keep it a little behind the index, so this fund's lead over it reads a little larger than over the index.
+# Generated: 2026-12-26T00:49:45.792600+00:00
+measure,1y,3y,5y,meaning
+Return a year,0.047509,0.070597,0.061789,"Annualised, with dividends reinvested."
+Benchmark a year,0.043381,0.068274,,"The benchmark over the same days, dividends included."
+Ahead of benchmark,0.004128,0.002323,,The fund's return a year less the benchmark's.
+Volatility,0.010152,0.009421,0.017427,"How widely its daily price swings, scaled to a year."
+Deepest fall,-0.005553,-0.005553,-0.028105,The largest fall from a high within the period.
