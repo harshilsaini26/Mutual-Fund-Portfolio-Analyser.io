@@ -1,0 +1,20 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 17.1% of portfolio value | Unresolved: 82.9% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 82.9% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:25:50.716258+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,82.855849
+Units of Other Schemes,Other funds,11.942554
+Government Securities,Bonds and other debt,3.666763
+Margin / Deposits,Cash and equivalents,2.205521
+TREPS / Repo / Reverse Repo,Cash and equivalents,1.794319
+Net Receivables / Payables,Cash and equivalents,-0.436287
+Derivative Positions,Derivatives,-2.028719

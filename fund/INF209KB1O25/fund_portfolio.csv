@@ -1,0 +1,51 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 92.6% of portfolio value | Unresolved: 7.4% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 7.4% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:23:50.368513+00:00
+holding,kind,weight_pct
+AMFI:INE685A01028,Shares,8.615206
+Not matched to a company,Shares,7.445139
+AMFI:INE044A01036,Shares,7.206927
+AMFI:INE059A01026,Shares,6.846563
+AMFI:INE406A01037,Shares,4.542544
+AMFI:INE570L01029,Shares,4.406717
+AMFI:INE361B01024,Shares,4.296786
+AMFI:INE600L01024,Shares,4.084689
+AMFI:INE634S01028,Shares,3.565178
+AMFI:INE031B01049,Shares,3.409716
+AMFI:INE358A01014,Shares,3.012073
+AMFI:INE068V01023,Shares,2.926846
+AMFI:INE326A01037,Shares,2.768153
+AMFI:INE168P01015,Shares,2.655485
+AMFI:INE0DK501011,Shares,2.489581
+AMFI:INE061F01013,Shares,2.387574
+AMFI:INE089A01031,Shares,2.340424
+AMFI:INE02ZQ01018,Shares,2.243580
+AMFI:INE571A01038,Shares,2.234715
+AMFI:INE376G01013,Shares,1.998913
+AMFI:INE682M01012,Shares,1.831649
+AMFI:INE199A01012,Shares,1.670983
+AMFI:INE406M01024,Shares,1.649972
+TREPS / Repo / Reverse Repo,Cash and equivalents,1.563847
+AMFI:INE540L01014,Shares,1.561371
+AMFI:INE594H01019,Shares,1.541191
+AMFI:INE112L01020,Shares,1.520164
+AMFI:INE0CZ201020,Shares,1.213891
+AMFI:INE043W01024,Shares,1.033088
+AMFI:INE101D01020,Shares,1.022922
+AMFI:INE0UOS01011,Shares,0.927295
+AMFI:INE013P01021,Shares,0.923258
+AMFI:INE877V01027,Shares,0.910389
+AMFI:INE987B01026,Shares,0.888497
+AMFI:INE398R01022,Shares,0.715693
+AMFI:INE027H01010,Shares,0.623147
+AMFI:INE456Z01021,Shares,0.605577
+AMFI:INE700A01033,Shares,0.498324
+Net Receivables / Payables,Cash and equivalents,-0.178067

@@ -1,0 +1,45 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 79.9% of portfolio value | Unresolved: 20.1% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 20.1% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:23:38.469874+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,20.093908
+AMFI:INE009A01021,Shares,8.985936
+AMFI:INE467B01029,Shares,8.107101
+AMFI:INE397D01024,Shares,7.471574
+AMFI:INE669C01036,Shares,7.262505
+AMFI:INE591G01025,Shares,5.247726
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.988650
+AMFI:INE262H01021,Shares,4.486360
+AMFI:INE860A01027,Shares,3.567043
+AMFI:INE136B01020,Shares,3.225760
+AMFI:INE982J01020,Shares,3.079019
+AMFI:INE00H001014,Shares,2.759939
+AMFI:INE0CLI01024,Shares,2.129443
+AMFI:INE055S01018,Shares,1.956839
+Margin / Deposits,Cash and equivalents,1.838171
+AMFI:INE0LP301011,Shares,1.493827
+AMFI:INE669E01016,Shares,1.427492
+AMFI:INE121R01077,Shares,1.306575
+AMFI:INE04I401011,Shares,1.304839
+AMFI:INE0LEZ01016,Shares,1.266836
+AMFI:INE269A01021,Shares,1.244104
+AMFI:INE684F01012,Shares,1.193551
+AMFI:INE0ILV01024,Shares,1.151669
+AMFI:INE221B01012,Shares,1.048710
+AMFI:INE738I01010,Shares,1.027224
+AMFI:INE417T01026,Shares,1.020174
+AMFI:INE759A01021,Shares,0.827436
+AMFI:INE00XB01019,Shares,0.479073
+AMFI:INE925R01014,Shares,0.381637
+AMFI:INE142M01025,Shares,0.375991
+Derivative Positions,Derivatives,-0.083311
+Net Receivables / Payables,Cash and equivalents,-0.665801

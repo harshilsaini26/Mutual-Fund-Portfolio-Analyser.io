@@ -1,0 +1,13 @@
+﻿# View: fund_performance
+# Question: How has it done for the risk taken?
+# As of: 2027-01-02
+# Data as of: 01 Jan 2027 (1 days old)
+# Coverage: — of portfolio value | Unresolved: — | Confidence: medium
+# Source modules: m2, m0
+# Notes:
+#   - Benchmark comparisons are left out of this public copy: the index data is licensed for personal use. The self-hosted app shows them.
+# Generated: 2027-01-02T02:29:48.813728+00:00
+measure,1y,3y,5y,meaning
+Return a year,0.066317,0.072734,0.068612,"Annualised, with dividends reinvested."
+Volatility,0.015171,0.011371,0.010417,"How widely its daily price swings, scaled to a year."
+Deepest fall,-0.003842,-0.003842,-0.003842,The largest fall from a high within the period.

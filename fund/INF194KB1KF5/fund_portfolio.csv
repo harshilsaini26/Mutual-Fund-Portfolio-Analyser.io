@@ -1,0 +1,48 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 90.1% of portfolio value | Unresolved: 9.9% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 9.9% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:21.878719+00:00
+holding,kind,weight_pct
+AMFI:INE044A01036,Shares,11.598520
+Not matched to a company,Shares,9.936483
+AMFI:INE059A01026,Shares,7.140168
+AMFI:INE361B01024,Shares,5.113161
+AMFI:INE326A01037,Shares,4.734730
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.501302
+AMFI:INE027H01010,Shares,3.865191
+AMFI:INE089A01031,Shares,3.832249
+AMFI:INE540L01014,Shares,3.720750
+AMFI:INE406A01037,Shares,3.646370
+AMFI:INE410P01011,Shares,3.360963
+AMFI:INE159A01016,Shares,3.175701
+AMFI:INE398R01022,Shares,2.781429
+AMFI:INE068V01023,Shares,2.625801
+AMFI:INE010B01027,Shares,2.618568
+AMFI:INE406M01024,Shares,2.571692
+AMFI:INE685A01028,Shares,2.539815
+AMFI:INE358A01014,Shares,2.333581
+AMFI:INE935A01035,Shares,1.947805
+AMFI:INE049B01025,Shares,1.937937
+AMFI:INE790G01031,Shares,1.873201
+AMFI:INE456Z01021,Shares,1.546749
+AMFI:INE804L01022,Shares,1.463931
+AMFI:INE058A01010,Shares,1.460342
+AMFI:INE182A01018,Shares,1.378870
+AMFI:INE575P01011,Shares,1.287864
+AMFI:INE594H01019,Shares,1.161366
+AMFI:INE203A01020,Shares,1.126853
+AMFI:INE570L01029,Shares,1.024774
+AMFI:INE191A01027,Shares,0.990093
+AMFI:INE031B01049,Shares,0.853950
+AMFI:INE474Q01031,Shares,0.805700
+AMFI:INE571A01038,Shares,0.738722
+AMFI:INE234A01025,Shares,0.220588
+Net Receivables / Payables,Cash and equivalents,0.059268
+Cash & Bank Balance,Cash and equivalents,0.025513

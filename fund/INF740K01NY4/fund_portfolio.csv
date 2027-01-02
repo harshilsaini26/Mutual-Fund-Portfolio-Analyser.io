@@ -1,0 +1,61 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 83.1% of portfolio value | Unresolved: 16.9% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 16.9% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:55.422893+00:00
+holding,kind,weight_pct
+Not matched to a company,Bonds and other debt,16.889465
+AMFI:INE040A01034,Shares,9.990424
+AMFI:INE090A01021,Shares,6.330753
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.582672
+Government Securities,Bonds and other debt,4.535048
+AMFI:INE154A01025,Shares,4.159267
+AMFI:INE238A01034,Shares,3.844693
+AMFI:INE101A01026,Shares,3.511905
+AMFI:INE733E01010,Shares,3.462599
+AMFI:INE059A01026,Shares,3.115808
+AMFI:INE123W01016,Shares,2.706947
+AMFI:INE540L01014,Shares,2.375594
+Units of Other Schemes,Other funds,2.273262
+AMFI:INE585B01010,Shares,2.055975
+AMFI:INE237A01036,Shares,1.926225
+AMFI:INE158A01026,Shares,1.873845
+AMFI:INE062A01020,Shares,1.626216
+AMFI:INE548C01032,Shares,1.593984
+AMFI:INE795G01014,Shares,1.503446
+AMFI:INE121J01017,Shares,1.489200
+AMFI:INE213A01029,Shares,1.436086
+AMFI:INE009A01021,Shares,1.402719
+AMFI:INE127D01025,Shares,1.382160
+AMFI:INE398R01022,Shares,1.126715
+AMFI:INE397D01024,Shares,1.125625
+AMFI:INE169A01031,Shares,1.041531
+AMFI:INE347G01014,Shares,1.001388
+AMFI:INE765G01017,Shares,0.958157
+AMFI:INE1JAR25012,"REITs, InvITs and other",0.953425
+AMFI:INE093I01010,Shares,0.930551
+AMFI:INE021A01026,Shares,0.877732
+AMFI:INE00F201020,Shares,0.818258
+AMFI:INE761H01022,Shares,0.765759
+AMFI:INE494B01023,Shares,0.755978
+AMFI:INE041025011,"REITs, InvITs and other",0.733240
+AMFI:INE01TY01017,Shares,0.697129
+AMFI:INE513A01022,Shares,0.624562
+AMFI:INE901L01018,Shares,0.572567
+AMFI:INE0J1Y01017,Shares,0.509677
+AMFI:INE348B01021,Shares,0.462493
+AMFI:INE242A01010,Shares,0.436938
+AMFI:INE136B01020,Shares,0.430758
+AMFI:INE603J01030,Shares,0.427793
+AMFI:INE405E01023,Shares,0.375352
+AMFI:INE094A01015,Shares,0.279910
+AMFI:INE00H001014,Shares,0.225037
+AMFI:INE414G01012,Bonds and other debt,0.209645
+AMFI:INE571A01038,Shares,0.125940
+Net Receivables / Payables,Cash and equivalents,-0.534453

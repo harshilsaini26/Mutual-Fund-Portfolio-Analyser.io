@@ -1,0 +1,47 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 94.9% of portfolio value | Unresolved: 5.1% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 5.1% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:23:50.607660+00:00
+holding,kind,weight_pct
+AMFI:INE062A01020,Shares,18.673776
+AMFI:INE733E01010,Shares,6.938871
+AMFI:INE257A01026,Shares,6.334933
+AMFI:INE752E01010,Shares,6.199877
+AMFI:INE692A01016,Shares,5.276288
+Not matched to a company,Shares,5.078091
+AMFI:INE457A01014,Shares,5.057849
+AMFI:INE263A01024,Shares,4.600561
+AMFI:INE129A01019,Shares,3.914033
+AMFI:INE572E01012,Shares,3.569800
+AMFI:INE084A01016,Shares,3.441277
+AMFI:INE0J1Y01017,Shares,3.276502
+AMFI:INE066F01020,Shares,2.759678
+AMFI:INE213A01029,Shares,2.758551
+AMFI:INE028A01039,Shares,2.607673
+AMFI:INE584A01023,Shares,2.601533
+AMFI:INE522F01014,Shares,2.257856
+AMFI:INE094A01015,Shares,2.052329
+AMFI:INE123W01016,Shares,1.797570
+AMFI:INE242A01010,Shares,1.717057
+AMFI:INE274J01014,Shares,1.361071
+AMFI:INE002S01010,Shares,1.193940
+TREPS / Repo / Reverse Repo,Cash and equivalents,0.930814
+AMFI:INE139A01034,Shares,0.865003
+Margin / Deposits,Cash and equivalents,0.862591
+AMFI:INE258A01024,Shares,0.780390
+AMFI:INE134E01011,Shares,0.768772
+AMFI:INE218I01013,Shares,0.594198
+AMFI:INE114A01011,Shares,0.546962
+Derivative Positions,Derivatives,0.429658
+AMFI:INE111A01025,Shares,0.387813
+AMFI:INE562A01011,Shares,0.352735
+AMFI:INE335Y01020,Shares,0.337268
+AMFI:INE844O01030,Shares,0.236725
+Net Receivables / Payables,Cash and equivalents,-0.562045

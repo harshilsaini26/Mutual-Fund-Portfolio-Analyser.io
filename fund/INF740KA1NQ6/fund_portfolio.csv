@@ -1,0 +1,53 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 96.1% of portfolio value | Unresolved: 3.9% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 3.9% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:25:07.816664+00:00
+holding,kind,weight_pct
+AMFI:INE090A01021,Shares,6.619534
+AMFI:INE397D01024,Shares,4.028588
+Not matched to a company,Shares,3.912388
+AMFI:INE154A01025,Shares,3.343325
+AMFI:INE009A01021,Shares,3.301226
+AMFI:INE239A01024,Shares,3.223854
+AMFI:INE1TAE01010,Shares,3.019611
+AMFI:INE081A01020,Shares,2.939999
+AMFI:INE171A01029,Shares,2.860321
+AMFI:INE917I01010,Shares,2.701876
+AMFI:INE158A01026,Shares,2.636624
+AMFI:INE860A01027,Shares,2.630363
+AMFI:INE118A01012,Shares,2.626515
+AMFI:INE196A01026,Shares,2.612169
+AMFI:INE669C01036,Shares,2.548687
+AMFI:INE066A01021,Shares,2.498772
+AMFI:INE406A01037,Shares,2.491036
+AMFI:INE935N01020,Shares,2.449287
+AMFI:INE323A01026,Shares,2.409843
+AMFI:INE216A01030,Shares,2.373939
+AMFI:INE127D01025,Shares,2.334294
+AMFI:INE326A01037,Shares,2.320793
+AMFI:INE121J01017,Shares,2.271080
+AMFI:INE259A01022,Shares,2.227694
+AMFI:INE298A01020,Shares,2.102459
+AMFI:INE093I01010,Shares,2.076757
+AMFI:INE455K01017,Shares,2.068137
+AMFI:INE280A01028,Shares,2.022861
+AMFI:INE159A01016,Shares,1.993231
+AMFI:INE075A01022,Shares,1.972303
+AMFI:INE346A01027,Shares,1.960920
+AMFI:INE267A01025,Shares,1.950999
+AMFI:INE010B01027,Shares,1.902157
+AMFI:INE0HOQ01053,Shares,1.805452
+AMFI:INE414G01012,Shares,1.798896
+AMFI:INE761H01022,Shares,1.772175
+AMFI:INE774D01024,Shares,1.740052
+AMFI:INE038A01020,Shares,1.730761
+AMFI:INE343G01021,Shares,1.658939
+TREPS / Repo / Reverse Repo,Cash and equivalents,1.104449
+Net Receivables / Payables,Cash and equivalents,-0.042366

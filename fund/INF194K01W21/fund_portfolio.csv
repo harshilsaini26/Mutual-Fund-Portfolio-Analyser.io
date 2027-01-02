@@ -1,0 +1,41 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 95.9% of portfolio value | Unresolved: 4.1% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 4.1% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:21.434548+00:00
+holding,kind,weight_pct
+AMFI:INE818H01020,Shares,7.335483
+AMFI:INE040A01034,Shares,7.216229
+AMFI:INE255A01020,Shares,6.695490
+AMFI:INE811K01011,Shares,6.601003
+AMFI:INE002A01018,Shares,5.589989
+AMFI:INE700A01033,Shares,5.441493
+AMFI:INE935A01035,Shares,5.353952
+AMFI:INE149A01033,Shares,5.255771
+AMFI:INE134E01011,Shares,4.806043
+Not matched to a company,Shares,4.122452
+AMFI:INE0J1F01024,Shares,3.640180
+TREPS / Repo / Reverse Repo,Cash and equivalents,3.637093
+AMFI:INE0JPD01013,Shares,3.535884
+AMFI:INE062A01020,Shares,3.340650
+AMFI:INE238A01034,Shares,3.260492
+AMFI:INE903U01023,Shares,2.553658
+AMFI:INE200M01039,Shares,2.518580
+AMFI:INE018A01030,Shares,2.516805
+AMFI:INE090A01021,Shares,2.499466
+AMFI:INE009A01021,Shares,2.376446
+AMFI:INE177H01039,Shares,2.247281
+AMFI:INE945H01021,Shares,2.037426
+AMFI:INE733E01010,Shares,2.008795
+AMFI:INE467B01029,Shares,1.684333
+Net Receivables / Payables,Cash and equivalents,1.222270
+AMFI:INE732I01021,Shares,1.196605
+AMFI:INE237A01036,Shares,1.193779
+Margin / Deposits,Cash and equivalents,0.089864
+Cash & Bank Balance,Cash and equivalents,0.022488

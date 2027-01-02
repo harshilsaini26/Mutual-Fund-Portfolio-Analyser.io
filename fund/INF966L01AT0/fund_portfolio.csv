@@ -1,0 +1,30 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 31 Oct 2026 (63 days old)
+# Coverage: 82.4% of portfolio value | Unresolved: 17.6% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - Holdings as of 31 Oct 2026 — 63 days old. Funds disclose monthly.
+#   - 17.6% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:28:37.643969+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,17.606742
+Derivative Positions,Derivatives,12.492571
+TREPS / Repo / Reverse Repo,Cash and equivalents,9.668741
+AMFI:INE154A01025,Shares,9.141577
+AMFI:INE364U01010,Shares,8.454657
+AMFI:INE346A01027,Shares,8.385706
+AMFI:INE361B01024,Shares,7.678361
+AMFI:INE423A01024,Shares,7.119514
+AMFI:INE324D01010,Shares,6.995440
+AMFI:INE397D01024,Shares,6.637612
+AMFI:INE775A01035,Shares,4.259499
+AMFI:INE180C01042,Shares,3.619045
+AMFI:INE010B01027,Shares,2.917813
+AMFI:INE548A01028,Shares,2.545126
+Government Securities,Bonds and other debt,2.467065
+AMFI:INE0J1Y01017,Shares,1.084502
+Net Receivables / Payables,Cash and equivalents,-11.073971

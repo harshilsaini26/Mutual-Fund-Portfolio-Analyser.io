@@ -1,0 +1,50 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 95.1% of portfolio value | Unresolved: 4.9% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 4.9% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:39.807299+00:00
+holding,kind,weight_pct
+AMFI:INE002A01018,Shares,10.092856
+AMFI:INE733E01010,Shares,7.483747
+AMFI:INE07Y701011,Shares,5.499234
+AMFI:INE257A01026,Shares,5.090898
+Not matched to a company,Shares,4.915613
+AMFI:INE018A01030,Shares,4.866655
+AMFI:INE522F01014,Shares,4.764944
+AMFI:INE848E01016,Shares,4.501887
+AMFI:INE274J01014,Shares,4.047443
+AMFI:INE213A01029,Shares,4.045881
+AMFI:INE752E01010,Shares,3.913855
+AMFI:INE094A01015,Shares,3.379364
+AMFI:INE245A01021,Shares,3.327350
+AMFI:INE589A01014,Shares,2.813888
+AMFI:INE117A01022,Shares,2.761822
+AMFI:INE129A01019,Shares,2.593386
+AMFI:INE473A01011,Shares,2.455506
+Cash & Bank Balance,Cash and equivalents,2.313953
+AMFI:INE347G01014,Shares,2.300288
+AMFI:INE200A01026,Shares,2.281920
+AMFI:INE298A01020,Shares,1.948739
+AMFI:INE003A01024,Shares,1.920912
+Government Securities,Bonds and other debt,1.695055
+AMFI:INE242A01010,Shares,1.471944
+AMFI:INE647U01026,Shares,1.433509
+AMFI:INE999A01023,Shares,1.094954
+AMFI:INE878B01027,Shares,1.013929
+AMFI:INE383A01012,Shares,1.011629
+AMFI:INE121E01018,Shares,0.985073
+AMFI:INE172A01027,Shares,0.971580
+AMFI:INE178A01016,Shares,0.903636
+AMFI:INE103A01014,Shares,0.707682
+AMFI:INE002S01010,Shares,0.554490
+Derivative Positions,Derivatives,0.551898
+AMFI:INE258G01013,Shares,0.426566
+AMFI:INE372A01015,Shares,0.240346
+AMFI:INE703B01027,Shares,0.231402
+Net Receivables / Payables,Cash and equivalents,-0.613834

@@ -1,0 +1,48 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 95.2% of portfolio value | Unresolved: 4.8% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 4.8% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:08.985493+00:00
+holding,kind,weight_pct
+Government Securities,Bonds and other debt,54.026465
+AMFI:INE002A01018,Shares,5.214295
+Not matched to a company,Shares,4.802124
+Cash & Bank Balance,Cash and equivalents,3.889110
+AMFI:INE397D01024,Shares,2.790731
+AMFI:INE062A01020,Shares,2.578853
+AMFI:INE009A01021,Shares,2.524045
+AMFI:INE040A01034,Shares,2.395047
+AMFI:INE090A01021,Shares,2.307043
+AMFI:INE0J1Y01017,Shares,1.801521
+AMFI:INE860A01027,Shares,1.593876
+AMFI:INE154A01025,Shares,1.569368
+AMFI:INE237A01036,Shares,1.523918
+AMFI:INE101A01026,Shares,1.388013
+AMFI:INE018A01030,Shares,1.252999
+Net Receivables / Payables,Cash and equivalents,1.176358
+AMFI:INE733E01010,Shares,1.095483
+AMFI:INE200M01039,Shares,0.956014
+AMFI:INE044A01036,Shares,0.948884
+AMFI:INE669C01036,Shares,0.806741
+AMFI:INE216A01030,Shares,0.706706
+AMFI:INE059A01026,Shares,0.608676
+AMFI:INE634S01028,Shares,0.595531
+AMFI:INE795G01014,Shares,0.557656
+AMFI:INE663F01032,Shares,0.489258
+AMFI:INE467B01029,Shares,0.455393
+AMFI:INE238A01034,Shares,0.330405
+AMFI:INE121J01017,Shares,0.282504
+AMFI:INE055S01018,Shares,0.280945
+AMFI:INE030A01027,Shares,0.231930
+AMFI:INE118H01025,Shares,0.228365
+AMFI:INE296A01032,Shares,0.218562
+AMFI:INE474Q01031,Shares,0.155511
+AMFI:INE379A01028,Shares,0.099144
+AMFI:INE660A01013,Shares,0.077755
+AMFI:INE158A01026,Shares,0.040771

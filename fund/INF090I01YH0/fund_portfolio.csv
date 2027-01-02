@@ -1,0 +1,61 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 79.7% of portfolio value | Unresolved: 20.3% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 20.3% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - 1 holding with a negative weight (written options or borrowing) are listed in the table and not drawn in the pictures.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:25:29.794729+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,20.320440
+Units of Other Schemes,Other funds,13.999733
+AMFI:INE062A01020,Shares,4.003383
+AMFI:INE040A01034,Shares,3.316179
+AMFI:INE090A01021,Shares,3.055022
+AMFI:INE238A01034,Shares,2.979175
+AMFI:INE101A01026,Shares,2.623241
+AMFI:INE397D01024,Shares,2.492956
+AMFI:INE018A01030,Shares,2.486193
+AMFI:INE481G01011,Shares,2.420822
+AMFI:INE237A01036,Shares,2.279646
+AMFI:INE1JAR25012,"REITs, InvITs and other",2.056785
+AMFI:INE066F01020,Shares,2.021635
+AMFI:INE196A01026,Shares,1.995800
+AMFI:INE059A01026,Shares,1.797825
+AMFI:INE646L01027,Shares,1.726493
+AMFI:INE002A01018,Shares,1.554217
+AMFI:INE860A01027,Shares,1.532324
+AMFI:INE216A01030,Shares,1.474428
+AMFI:INE081A01020,Shares,1.399964
+AMFI:INE280A01028,Shares,1.344738
+AMFI:INE457L01029,Shares,1.343731
+AMFI:INE245A01021,Shares,1.254362
+AMFI:INE0IX101010,Shares,1.241342
+AMFI:INE406M01024,Shares,1.199179
+AMFI:INE038A01020,Shares,1.181232
+AMFI:INE302A01020,Shares,1.152931
+AMFI:INE200A01026,Shares,1.128238
+AMFI:INE263A01024,Shares,1.075163
+AMFI:INE0DYJ01015,Shares,1.068787
+AMFI:INE298A01020,Shares,1.060853
+AMFI:INE009A01021,Shares,1.060315
+AMFI:INE176B01034,Shares,1.031340
+AMFI:INE15B701018,Shares,1.015496
+AMFI:INE427F01016,Shares,0.977698
+AMFI:INE19RI01016,Shares,0.973222
+AMFI:INE379A01028,Shares,0.925077
+AMFI:INE342J01019,Shares,0.858147
+AMFI:INE486A01021,Shares,0.838683
+AMFI:INE804L01022,Shares,0.739065
+AMFI:INE285A01027,Shares,0.734840
+AMFI:INE00XB01019,Shares,0.602344
+AMFI:INE811K01011,Shares,0.556127
+AMFI:INE213A01029,Shares,0.527213
+AMFI:INE112L01020,Shares,0.458007
+AMFI:INE398R01022,Shares,0.242952
+Derivative Positions,Derivatives,-0.026628
+Net Receivables / Payables,Cash and equivalents,-0.100715

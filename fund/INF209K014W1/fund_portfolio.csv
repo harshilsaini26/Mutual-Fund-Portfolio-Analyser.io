@@ -1,0 +1,48 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 90.0% of portfolio value | Unresolved: 10.0% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 10.0% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:23:33.858166+00:00
+holding,kind,weight_pct
+AMFI:INE090A01021,Shares,15.309876
+AMFI:INE040A01034,Shares,11.658196
+Not matched to a company,Shares,10.011258
+AMFI:INE238A01034,Shares,8.202797
+AMFI:INE296A01032,Shares,7.265873
+AMFI:INE062A01020,Shares,5.505999
+AMFI:INE237A01036,Shares,3.986940
+AMFI:INE572E01012,Shares,3.197540
+TREPS / Repo / Reverse Repo,Cash and equivalents,2.870367
+AMFI:INE123W01016,Shares,2.653238
+AMFI:INE949L01017,Shares,2.645021
+AMFI:INE0HOQ01053,Shares,2.561191
+AMFI:INE457A01014,Shares,2.553963
+AMFI:INE491A01021,Shares,1.971675
+AMFI:INE765G01017,Shares,1.850684
+AMFI:INE692A01016,Shares,1.830901
+AMFI:INE417T01026,Shares,1.706338
+AMFI:INE481N01025,Shares,1.373350
+AMFI:INE976G01028,Shares,1.328551
+AMFI:INE551W01018,Shares,1.231867
+AMFI:INE852O01025,Shares,1.228693
+AMFI:INE756I01012,Shares,1.146075
+AMFI:INE795G01014,Shares,1.069633
+AMFI:INE149A01033,Shares,1.015191
+AMFI:INE575P01011,Shares,0.939047
+AMFI:INE03JT01014,Shares,0.933661
+AMFI:INE00F201020,Shares,0.767418
+AMFI:INE036D01028,Shares,0.688661
+AMFI:INE530B01024,Shares,0.675170
+Margin / Deposits,Cash and equivalents,0.659006
+AMFI:INE549H01021,Shares,0.643541
+Derivative Positions,Derivatives,0.420127
+AMFI:INE128S01021,Shares,0.390946
+AMFI:INE346A01027,Shares,0.090286
+AMFI:INE596I01020,Shares,0.023437
+Net Receivables / Payables,Cash and equivalents,-0.406517

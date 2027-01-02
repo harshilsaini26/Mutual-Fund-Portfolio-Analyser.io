@@ -1,0 +1,19 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 34.9% of portfolio value | Unresolved: 65.1% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 65.1% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+# Generated: 2027-01-02T02:27:04.124400+00:00
+holding,kind,weight_pct
+Not matched to a company,Bonds and other debt,65.116959
+Government Securities,Bonds and other debt,21.785209
+TREPS / Repo / Reverse Repo,Cash and equivalents,6.869962
+AMFI:INE041025011,"REITs, InvITs and other",2.168755
+Net Receivables / Payables,Cash and equivalents,1.399407
+AMFI:INE414G01012,Bonds and other debt,1.141373
+AMFI:INE0NDH25011,"REITs, InvITs and other",0.784840
+AMFI:INE0FDU25010,"REITs, InvITs and other",0.733495

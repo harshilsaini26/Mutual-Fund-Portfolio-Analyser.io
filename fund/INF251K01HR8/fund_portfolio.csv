@@ -1,0 +1,61 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 31.3% of portfolio value | Unresolved: 68.7% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 68.7% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:38.894406+00:00
+holding,kind,weight_pct
+Not matched to a company,Bonds and other debt,68.729489
+Cash & Bank Balance,Cash and equivalents,5.732320
+Government Securities,Bonds and other debt,3.286819
+Net Receivables / Payables,Cash and equivalents,2.127320
+AMFI:INE062A01020,Shares,1.095112
+AMFI:INE238A01034,Shares,0.763073
+AMFI:INE361B01024,Shares,0.762268
+AMFI:INE646L01027,Shares,0.737190
+AMFI:INE090A01021,Shares,0.704307
+AMFI:INE018A01030,Shares,0.636347
+AMFI:INE745G01043,Shares,0.626660
+AMFI:INE494B01023,Shares,0.591259
+AMFI:INE634S01028,Shares,0.570518
+AMFI:INE101A01026,Shares,0.548575
+AMFI:INE280A01028,Shares,0.541940
+AMFI:INE257A01026,Shares,0.537812
+AMFI:INE733E01010,Shares,0.525618
+AMFI:INE121R01077,Shares,0.521355
+AMFI:INE318A01026,Shares,0.493090
+AMFI:INE545U01014,Shares,0.486654
+AMFI:INE572E01012,Shares,0.486089
+AMFI:INE944F01028,Shares,0.482558
+AMFI:INE491A01021,Shares,0.480656
+AMFI:INE036D01028,Shares,0.477469
+AMFI:INE296A01032,Shares,0.458692
+AMFI:INE674K01013,Shares,0.446331
+AMFI:INE123W01016,Shares,0.443645
+AMFI:INE212S01015,Shares,0.438463
+AMFI:INE473A01011,Shares,0.427042
+AMFI:INE301O01023,Shares,0.417314
+AMFI:INE551W01018,Shares,0.411724
+AMFI:INE237A01036,Shares,0.406238
+AMFI:INE263A01024,Shares,0.386186
+AMFI:INE121A01024,Shares,0.377022
+AMFI:INE298J01013,Shares,0.372456
+AMFI:INE180A01020,Shares,0.362801
+AMFI:INE949L01017,Shares,0.360931
+AMFI:INE669C01036,Shares,0.338915
+AMFI:INE585B01010,Shares,0.326324
+AMFI:INE1TAE01010,Shares,0.313785
+AMFI:INE298A01020,Shares,0.313335
+AMFI:INE878B01027,Shares,0.251686
+AMFI:INE040A01034,Shares,0.228395
+AMFI:INE326A01037,Shares,0.220579
+AMFI:INE686Y01026,Shares,0.197790
+AMFI:INE01EA01019,Shares,0.178794
+AMFI:INE07Y701011,Shares,0.167373
+AMFI:INE324D01010,Shares,0.160173
+AMFI:INE009A01021,Shares,0.049508

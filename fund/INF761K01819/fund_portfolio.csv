@@ -1,0 +1,38 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 50.6% of portfolio value | Unresolved: 49.4% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 49.4% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:32.561107+00:00
+holding,kind,weight_pct
+Not matched to a company,Bonds and other debt,49.361039
+Government Securities,Bonds and other debt,18.992792
+TREPS / Repo / Reverse Repo,Cash and equivalents,9.701087
+AMFI:INE935A01035,Shares,2.511076
+AMFI:INE018A01030,Shares,1.950031
+AMFI:INE062A01020,Shares,1.780717
+AMFI:INE090A01021,Shares,1.405530
+Net Receivables / Payables,Cash and equivalents,1.400108
+AMFI:INE531E01026,Shares,1.222592
+AMFI:INE982J01020,Shares,1.150168
+AMFI:INE733E01010,Shares,1.048830
+AMFI:INE397D01024,Shares,1.044243
+AMFI:INE742F01042,Shares,0.992253
+AMFI:INE119A01028,Shares,0.930116
+AMFI:INE263A01024,Shares,0.912878
+AMFI:INE752E01010,Shares,0.894390
+AMFI:INE089A01031,Shares,0.760106
+Physical Commodity,Shares,0.727578
+AMFI:INE284S01014,Shares,0.592877
+AMFI:INE301A01014,Shares,0.581757
+AMFI:INE101A01026,Shares,0.535188
+AMFI:INE562A01011,Shares,0.534493
+AMFI:INE481G01011,Shares,0.516700
+AMFI:INE040A01034,Shares,0.243128
+AMFI:INE0WO601020,Shares,0.105231
+AMFI:INE07K301024,Shares,0.105092

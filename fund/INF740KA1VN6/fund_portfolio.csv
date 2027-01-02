@@ -1,0 +1,23 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 100.0% of portfolio value | Unresolved: — | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:25:06.373442+00:00
+holding,kind,weight_pct
+AMFI:INE090A01021,Shares,23.049811
+AMFI:INE040A01034,Shares,21.570714
+AMFI:INE237A01036,Shares,20.433540
+AMFI:INE238A01034,Shares,18.363265
+AMFI:INE171A01029,Shares,5.348488
+AMFI:INE095A01012,Shares,3.588430
+AMFI:INE092T01019,Shares,3.388320
+AMFI:INE528G01035,Shares,1.804447
+AMFI:INE976G01028,Shares,1.399544
+AMFI:INE545U01014,Shares,0.957529
+TREPS / Repo / Reverse Repo,Cash and equivalents,0.154064
+Net Receivables / Payables,Cash and equivalents,-0.058152

@@ -1,0 +1,49 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 95.2% of portfolio value | Unresolved: 4.8% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 4.8% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:11.558529+00:00
+holding,kind,weight_pct
+AMFI:INE040A01034,Shares,16.752779
+AMFI:INE090A01021,Shares,13.380786
+AMFI:INE062A01020,Shares,8.890425
+AMFI:INE238A01034,Shares,5.055280
+Not matched to a company,Shares,4.783968
+AMFI:INE237A01036,Shares,4.146156
+AMFI:INE296A01032,Shares,3.548120
+Cash & Bank Balance,Cash and equivalents,3.020827
+AMFI:INE123W01016,Shares,2.861497
+AMFI:INE976G01028,Shares,2.615199
+AMFI:INE660A01013,Shares,2.533118
+AMFI:INE995S01015,Shares,2.339835
+AMFI:INE031A01017,Shares,2.224009
+AMFI:INE918I01026,Shares,2.223990
+AMFI:INE612J01015,Shares,2.081952
+AMFI:INE03JT01014,Shares,1.986423
+AMFI:INE732I01021,Shares,1.935063
+AMFI:INE00F201020,Shares,1.899948
+AMFI:INE171A01029,Shares,1.864434
+AMFI:INE121A01024,Shares,1.724640
+AMFI:INE007A01025,Shares,1.618231
+AMFI:INE118H01025,Shares,1.541781
+AMFI:INE180A01020,Shares,1.522416
+Derivative Positions,Derivatives,1.091718
+AMFI:INE765G01017,Shares,1.073494
+AMFI:INE138Y01010,Shares,1.017303
+Units of Other Schemes,Other funds,1.012281
+AMFI:INE377Y01014,Shares,0.966286
+AMFI:INE503A01015,Shares,0.785613
+AMFI:INE725G01011,Shares,0.780173
+AMFI:INE982J01020,Shares,0.701897
+AMFI:INE551W01018,Shares,0.677834
+Net Receivables / Payables,Cash and equivalents,0.476523
+AMFI:INE456Z01021,Shares,0.396345
+AMFI:INE417T01026,Shares,0.218754
+AMFI:INE572E01012,Shares,0.199105
+AMFI:INE745G01043,Shares,0.051797

@@ -1,0 +1,48 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 84.8% of portfolio value | Unresolved: 15.2% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 15.2% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:23:34.654835+00:00
+holding,kind,weight_pct
+Not matched to a company,Shares,15.246856
+AMFI:INE002A01018,Shares,13.371737
+AMFI:INE018A01030,Shares,6.386571
+AMFI:INE101A01026,Shares,5.028543
+AMFI:INE296A01032,Shares,4.339244
+AMFI:INE047A01021,Shares,4.247980
+AMFI:INE423A01024,Shares,4.246945
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.079933
+AMFI:INE079A01024,Shares,2.821150
+AMFI:INE974X01010,Shares,2.691253
+AMFI:INE019A01038,Shares,2.679973
+AMFI:INE067A01029,Shares,2.435671
+AMFI:INE482A01020,Shares,2.432436
+AMFI:INE0Q3R01026,Shares,2.160005
+AMFI:INE191B01025,Shares,2.096645
+AMFI:INE742F01042,Shares,1.968765
+AMFI:INE034A01011,Shares,1.958717
+AMFI:INE081A01020,Shares,1.901333
+AMFI:INE684F01012,Shares,1.785307
+AMFI:INE0DK501011,Shares,1.772320
+AMFI:INE811A01020,Shares,1.582588
+AMFI:INE142Z01019,Shares,1.428148
+AMFI:INE100A01010,Shares,1.426132
+AMFI:INE814H01029,Shares,1.402325
+AMFI:INE465A01025,Shares,1.326505
+AMFI:INE092A01019,Shares,1.280553
+AMFI:INE269A01021,Shares,1.165917
+AMFI:INE797F01020,Shares,1.075298
+AMFI:INE669C01036,Shares,1.049785
+AMFI:INE364U01010,Shares,1.044409
+AMFI:INE732A01036,Shares,0.880579
+AMFI:INE183A01024,Shares,0.858242
+AMFI:INE120A01034,Shares,0.782099
+AMFI:INE324A01032,Shares,0.692020
+AMFI:INE669E01016,Shares,0.516040
+Net Receivables / Payables,Cash and equivalents,-0.162024

@@ -1,0 +1,48 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 67.7% of portfolio value | Unresolved: 32.3% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 32.3% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:24:56.822165+00:00
+holding,kind,weight_pct
+Government Securities,Bonds and other debt,41.023582
+Not matched to a company,Bonds and other debt,32.323060
+TREPS / Repo / Reverse Repo,Cash and equivalents,4.296428
+AMFI:INE040A01034,Shares,3.268257
+AMFI:INE154A01025,Shares,1.292623
+AMFI:INE733E01010,Shares,1.235692
+AMFI:INE059A01026,Shares,1.098945
+AMFI:INE090A01021,Shares,1.044078
+AMFI:INE540L01014,Shares,1.041790
+AMFI:INE101A01026,Shares,0.952318
+AMFI:INE123W01016,Shares,0.945788
+AMFI:INE009A01021,Shares,0.888019
+AMFI:INE238A01034,Shares,0.842865
+AMFI:INE237A01036,Shares,0.814287
+AMFI:INE121J01017,Shares,0.814008
+AMFI:INE585B01010,Shares,0.804129
+AMFI:INE795G01014,Shares,0.786659
+AMFI:INE09VQ01012,Shares,0.770863
+AMFI:INE127D01025,Shares,0.769468
+AMFI:INE213A01029,Shares,0.730230
+AMFI:INE158A01026,Shares,0.728165
+AMFI:INE01TY01017,Shares,0.501388
+AMFI:INE765G01017,Shares,0.469015
+AMFI:INE398R01022,Shares,0.395785
+AMFI:INE347G01014,Shares,0.344045
+AMFI:INE1JAR25012,"REITs, InvITs and other",0.298499
+AMFI:INE169A01031,Shares,0.266462
+AMFI:INE0J1Y01017,Shares,0.261996
+AMFI:INE901L01018,Shares,0.236712
+AMFI:INE059D01020,Shares,0.187148
+AMFI:INE093I01010,Shares,0.184357
+AMFI:INE136B01020,Shares,0.177436
+AMFI:INE242A01010,Shares,0.151985
+AMFI:INE094A01015,Shares,0.148022
+AMFI:INE571A01038,Shares,0.016354
+Net Receivables / Payables,Cash and equivalents,-0.110458

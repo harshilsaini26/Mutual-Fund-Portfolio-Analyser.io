@@ -1,0 +1,50 @@
+﻿# View: fund_portfolio
+# Question: What does this fund own?
+# As of: 2027-01-02
+# Data as of: 30 Nov 2026 (33 days old)
+# Coverage: 96.9% of portfolio value | Unresolved: 3.1% | Confidence: medium
+# Source modules: m3, m0
+# Notes:
+#   - 3.1% of this fund's portfolio could not be identified to a company; it is shown as a separate block.
+#   - This portfolio comes from Groww's page for the fund, an aggregator, not from the fund house's own file. The page carries no ISINs, so more of it is unresolved than the fund house's file would leave.
+#   - Sectors are as the fund house labels them; two fund houses may name the same sector differently.
+# Generated: 2027-01-02T02:23:31.434475+00:00
+holding,kind,weight_pct
+AMFI:INE361B01024,Shares,3.530109
+AMFI:INE296A01032,Shares,3.295917
+AMFI:INE196A01026,Shares,3.225568
+AMFI:INE121A01024,Shares,3.208545
+AMFI:INE123W01016,Shares,3.206869
+AMFI:INE347G01014,Shares,3.182212
+AMFI:INE239A01024,Shares,3.174057
+AMFI:INE127D01025,Shares,3.158559
+AMFI:INE685A01028,Shares,3.150162
+AMFI:INE918I01026,Shares,3.147457
+Not matched to a company,Shares,3.122139
+AMFI:INE494B01023,Shares,3.098626
+AMFI:INE854D01024,Shares,3.034006
+AMFI:INE343H01029,Shares,3.010099
+AMFI:INE669C01036,Shares,2.991895
+AMFI:INE066F01020,Shares,2.990206
+AMFI:INE280A01028,Shares,2.990015
+AMFI:INE318A01026,Shares,2.954142
+AMFI:INE414G01012,Shares,2.944665
+AMFI:INE019A01038,Shares,2.934414
+AMFI:INE262H01021,Shares,2.921698
+AMFI:INE814H01029,Shares,2.912755
+AMFI:INE917I01010,Shares,2.875205
+AMFI:INE151A01013,Shares,2.861486
+AMFI:INE591G01025,Shares,2.808654
+AMFI:INE742F01042,Shares,2.779475
+AMFI:INE455K01017,Shares,2.745139
+AMFI:INE935N01020,Shares,2.710371
+AMFI:INE298A01020,Shares,2.703879
+AMFI:INE881D01027,Shares,2.657729
+AMFI:INE010B01027,Shares,2.595129
+AMFI:INE021A01026,Shares,2.311927
+AMFI:INE702C01027,Shares,2.093384
+AMFI:INE634S01028,Shares,1.804568
+TREPS / Repo / Reverse Repo,Cash and equivalents,0.705844
+AMFI:INE765G01017,Shares,0.312825
+AMFI:INE522F01014,Shares,0.094384
+Net Receivables / Payables,Cash and equivalents,-0.244114
